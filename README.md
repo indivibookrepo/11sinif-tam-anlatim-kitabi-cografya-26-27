@@ -1,0 +1,1 @@
+# 11sinif-tam-anlatim-kitabi-cografya-26-27
